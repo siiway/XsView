@@ -25,7 +25,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^6.0.8",
-    "terser": "^5.42.0",
+    "terser": "^5.51.4",
     "typescript": "~5.7.2",
     "unplugin-auto-import": "^19.3.0",
     "vfonts": "^0.0.3",
